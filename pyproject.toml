@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillset"
+version = "0.1.0"
+description = "Keep only the Agent Skills you need active. Profiles, per-project activation and token cost for Claude Code, Codex and Gemini CLI."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["agent-skills", "claude-code", "codex", "gemini-cli", "llm", "context-window", "profiles"]
+
+[project.scripts]
+skillset = "skillset.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["skillset*"]
